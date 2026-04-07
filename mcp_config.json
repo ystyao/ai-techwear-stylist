@@ -17,6 +17,13 @@
       "env": {
         "DATABASE_URI": "postgres://user:password@localhost:5432/mydb"
       }
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
     }
   }
 }
